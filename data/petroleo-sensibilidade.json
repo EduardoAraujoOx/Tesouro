@@ -1,58 +1,58 @@
 {
- "coletado_em": "2026-11-20T16:50:42Z",
+ "coletado_em": "2026-12-07T23:00:51Z",
  "metodo": "Estimado sobre a história mensal; ver scripts/analisar_petroleo.py",
  "royalties": {
   "defasagem_meses": 2,
-  "k": 831.3305013876229,
+  "k": 829.9757088341564,
   "k_ate_2025": 818.5118836716517,
   "n": 36,
-  "desvio_log": 0.06913626217502301,
+  "desvio_log": 0.07050175659209772,
   "amostra": {
    "de": "2019-03",
-   "ate": "2026-07",
-   "n": 89
+   "ate": "2026-10",
+   "n": 92
   },
   "por_defasagem": [
    {
     "defasagem": 0,
-    "r2": 0.25,
-    "elast_preco": 0.52,
-    "elast_producao": 0.38
+    "r2": 0.315,
+    "elast_preco": 0.56,
+    "elast_producao": 0.42
    },
    {
     "defasagem": 1,
-    "r2": 0.513,
+    "r2": 0.558,
     "elast_preco": 0.76,
-    "elast_producao": 0.63
+    "elast_producao": 0.64
    },
    {
     "defasagem": 2,
-    "r2": 0.935,
-    "elast_preco": 1.02,
-    "elast_producao": 0.96
+    "r2": 0.94,
+    "elast_preco": 1.01,
+    "elast_producao": 0.95
    },
    {
     "defasagem": 3,
-    "r2": 0.455,
-    "elast_preco": 0.75,
-    "elast_producao": 0.63
+    "r2": 0.498,
+    "elast_preco": 0.77,
+    "elast_producao": 0.65
    },
    {
     "defasagem": 4,
-    "r2": 0.148,
-    "elast_preco": 0.46,
-    "elast_producao": 0.32
+    "r2": 0.208,
+    "elast_preco": 0.51,
+    "elast_producao": 0.39
    }
   ],
   "k_por_ano_relativo": {
-   "2019": 0.945,
-   "2020": 0.935,
-   "2021": 1.021,
-   "2022": 0.982,
-   "2023": 0.935,
-   "2024": 1.013,
-   "2025": 1.008,
-   "2026": 0.993
+   "2019": 0.947,
+   "2020": 0.937,
+   "2021": 1.023,
+   "2022": 0.983,
+   "2023": 0.937,
+   "2024": 1.015,
+   "2025": 1.009,
+   "2026": 0.976
   },
   "fora_da_amostra": {
    "meses": [
@@ -90,23 +90,36 @@
      "mes": "2026-07",
      "previsto": 115867154,
      "realizado": 116564639
+    },
+    {
+     "mes": "2026-08",
+     "previsto": 90113750,
+     "realizado": 86670428
+    },
+    {
+     "mes": "2026-09",
+     "previsto": 96731717,
+     "realizado": 90956197
+    },
+    {
+     "mes": "2026-10",
+     "previsto": 105753632,
+     "realizado": 99077819
     }
    ],
-   "previsto": 605127766,
-   "realizado": 605507917
+   "previsto": 897726865,
+   "realizado": 882212360
   }
  },
  "participacao_especial": {
-  "a": -3.631045232594264,
-  "elasticidade": 2.022289835224105,
-  "erro_padrao_elasticidade": 0.2463580412603791,
-  "r2": 0.838275189220083,
+  "a": -3.914838757893282,
+  "elasticidade": 2.0477702204039763,
+  "erro_padrao_elasticidade": 0.243043728029425,
+  "r2": 0.8452185946524586,
   "n": 15,
-  "desvio_log": 0.2069515093729746,
+  "desvio_log": 0.2041673415732484,
   "elasticidade_ate_2025": 3.0648139504738308,
-  "pagamentos_derivados": [
-   "2026-08"
-  ],
+  "pagamentos_derivados": [],
   "fora_da_amostra": [
    {
     "mes": "2026-02",
@@ -123,8 +136,8 @@
    {
     "mes": "2026-08",
     "previsto": 1470527617,
-    "realizado": 526536934,
-    "derivado": true
+    "realizado": 541274966,
+    "derivado": false
    }
   ]
  },
@@ -147,11 +160,11 @@
   "icms_petroleo": 3006109004.0
  },
  "base_2026": {
-  "brent": 96.30490909090909,
-  "cambio": 5.188909090909092,
-  "producao": 253.7111111111111,
-  "ate_preco": "2026-11",
-  "ate_producao": "2026-09"
+  "brent": 96.44266666666668,
+  "cambio": 5.228,
+  "producao": 254.7,
+  "ate_preco": "2026-12",
+  "ate_producao": "2026-10"
  },
  "fator_alinea_171252": 1.045765083289986
 }

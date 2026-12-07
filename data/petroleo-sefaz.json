@@ -1,7 +1,7 @@
 {
  "fonte": "SEFAZ-ES, Demonstrativo mensal da realização da receita orçamentária (valores em reais; naturezas 'Principal')",
  "pagina": "https://sefaz.es.gov.br/receita-realizada-mensal-2",
- "coletado_em": "2026-11-20T10:23:23Z",
+ "coletado_em": "2026-12-07T23:00:08Z",
  "naturezas": {
   "17125211": "Royalties (Lei 7.990/89)",
   "17125221": "Excedente da produção (Lei 9.478/97, art. 49)",
@@ -500,6 +500,84 @@
      "prevista": 16650087.0,
      "mes": 2825037.1,
      "acumulado": 15420233.84
+    }
+   }
+  },
+  {
+   "ano": 2026,
+   "mes": 8,
+   "naturezas": {
+    "17125211": {
+     "prevista": 477635355.47,
+     "mes": 49334831.2,
+     "acumulado": 394242325.85
+    },
+    "17125221": {
+     "prevista": 349015320.0,
+     "mes": 37335596.36,
+     "acumulado": 297936018.75
+    },
+    "17125231": {
+     "prevista": 1080493982.67,
+     "mes": 541274965.79,
+     "acumulado": 1118684173.66
+    },
+    "17125241": {
+     "prevista": 16650087.0,
+     "mes": 2308685.88,
+     "acumulado": 17728919.72
+    }
+   }
+  },
+  {
+   "ano": 2026,
+   "mes": 9,
+   "naturezas": {
+    "17125211": {
+     "prevista": 477635355.47,
+     "mes": 51705762.44,
+     "acumulado": 445948088.29
+    },
+    "17125221": {
+     "prevista": 361015320.0,
+     "mes": 39250434.13,
+     "acumulado": 337186452.88
+    },
+    "17125231": {
+     "prevista": 1256707903.67,
+     "mes": 3969358.47,
+     "acumulado": 1122653532.13
+    },
+    "17125241": {
+     "prevista": 16650087.0,
+     "mes": 2247513.77,
+     "acumulado": 19976433.49
+    }
+   }
+  },
+  {
+   "ano": 2026,
+   "mes": 10,
+   "naturezas": {
+    "17125211": {
+     "prevista": 477635355.47,
+     "mes": 56334180.87,
+     "acumulado": 502282269.16
+    },
+    "17125221": {
+     "prevista": 361015320.0,
+     "mes": 42743638.33,
+     "acumulado": 379930091.21
+    },
+    "17125231": {
+     "prevista": 1256813183.11,
+     "mes": 1807550.76,
+     "acumulado": 1124461082.89
+    },
+    "17125241": {
+     "prevista": 16650087.0,
+     "mes": 2530665.47,
+     "acumulado": 22507098.96
     }
    }
   }

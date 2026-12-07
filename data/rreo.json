@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-02T23:30:20+00:00",
+  "geradoEm": "2026-12-07T22:56:12+00:00",
   "fonte": "Siconfi, RREO e RGF do Poder Executivo; ANP (royalties); Banco Central (IPCA)",
   "serie": [
     {
@@ -193,30 +193,30 @@
     },
     {
       "ano": 2026,
-      "bimestre": 4,
-      "receitaPrevista": 32126679667.25,
-      "receitaRealizada": 22960770158.84,
-      "despesaAutorizada": 34119870275.3,
-      "despesaLiquidada": 19520647592.71,
-      "investimentoAutorizado": 6588117100.33,
-      "investimentoLiquidado": 2481710771.76,
-      "rcl12m": 31034945363.89,
-      "funcao_educacao_liquidada": 2504004175.49,
-      "funcao_saude_liquidada": 3629772260.67,
-      "funcao_seguranca_liquidada": 1916714434.77,
-      "funcao_transporte_liquidada": 1071891214.72,
-      "funcao_previdencia_liquidada": 3557918563.54,
-      "funcao_encargos_liquidada": 1734833959.47,
-      "funcao_educacao_autorizada": 4272078637.92,
-      "funcao_saude_autorizada": 5472698530.73,
-      "funcao_seguranca_autorizada": 3132539528.28,
-      "funcao_transporte_autorizada": 2380882738.02,
-      "funcao_previdencia_autorizada": 5616971280.69,
-      "funcao_encargos_autorizada": 2885482485.37,
-      "previdenciaReparticao": -1872460934.25,
-      "previdenciaCapitalizacao": 448401586.19,
-      "previdenciaAportes": 1849694972.04,
-      "previdenciaMilitares": -932034887.18
+      "bimestre": 5,
+      "receitaPrevista": 32604726498.05,
+      "receitaRealizada": 28255663219.47,
+      "despesaAutorizada": 35083060463.8,
+      "despesaLiquidada": 24946288892.8,
+      "investimentoAutorizado": 6944536108.25,
+      "investimentoLiquidado": 3402430176.86,
+      "rcl12m": 31239633709.93,
+      "funcao_educacao_liquidada": 3222950726.35,
+      "funcao_saude_liquidada": 4630624948.75,
+      "funcao_seguranca_liquidada": 2441206970.36,
+      "funcao_transporte_liquidada": 1517429389.2,
+      "funcao_previdencia_liquidada": 4467589716.87,
+      "funcao_encargos_liquidada": 2148862707.63,
+      "funcao_educacao_autorizada": 4358990703.91,
+      "funcao_saude_autorizada": 5891811281.71,
+      "funcao_seguranca_autorizada": 3199083608.02,
+      "funcao_transporte_autorizada": 2508801488.36,
+      "funcao_previdencia_autorizada": 5693971280.69,
+      "funcao_encargos_autorizada": 2868218724.16,
+      "previdenciaReparticao": -2356920299.61,
+      "previdenciaCapitalizacao": 490407517.95,
+      "previdenciaAportes": 2331878574.02,
+      "previdenciaMilitares": -1185283523.59
     }
   ],
   "caixa": [
@@ -356,7 +356,9 @@
       "2026-05": 1942548533.41,
       "2026-06": 2137916531.91,
       "2026-07": 2314769740.13,
-      "2026-08": 2082591875.49
+      "2026-08": 2082591875.49,
+      "2026-09": 2008696138.83,
+      "2026-10": 1868336174.38
     },
     "fpe": {
       "2019-01": 146747670.06,
@@ -450,7 +452,9 @@
       "2026-05": 348628163.94,
       "2026-06": 381522498.95,
       "2026-07": 232861827.34,
-      "2026-08": 321041983.51
+      "2026-08": 321041983.51,
+      "2026-09": 255181497.17,
+      "2026-10": 253736898.2
     },
     "royalties": {
       "2019-01": 65663305.28,
@@ -959,6 +963,10 @@
     {
       "mes": "2026-09",
       "var": 0.82
+    },
+    {
+      "mes": "2026-10",
+      "var": 0.14
     }
   ]
 }
